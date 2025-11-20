@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>New Prescription</title>
+  <link rel="stylesheet" href="../css/prescriptions.css" />
+</head>
+<body class="prescriptions-new">
+
+  <h1>Add New Prescription</h1>
+
+  <div class="form-box">
+    <label>Patient Name:</label>
+    <input type="text" id="patient" placeholder="John Doe" />
+
+    <label>Doctor:</label>
+    <input type="text" id="doctor" placeholder="Dr. Smith" />
+
+    <label>Date:</label>
+    <input type="date" id="date" />
+
+    <label>Medicines (comma separated):</label>
+    <input type="text" id="medicines" placeholder="Paracetamol, Amoxicillin" />
+
+    <button onclick="addPrescription()">Save Prescription</button>
+  </div>
+
+  <script src="../js/prescriptions.js"></script>
+</body>
+</html>

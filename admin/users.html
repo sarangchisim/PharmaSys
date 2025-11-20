@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Users</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+
+<body class="admin-users">
+<div id="layout">
+  <aside>
+    <h2>PharmaSys</h2>
+    <a href="../index.html">Dashboard</a>
+    <a href="../inventory/list.html">Inventory</a>
+    <a href="../pos/pos.html">POS / Sales</a>
+    <a href="../purchases/list.html">Purchases</a>
+    <a href="../prescriptions/list.html">Prescriptions</a>
+    <a href="../reports/reports.html">Reports</a>
+    <a class="active" href="users.html">Admin</a>
+  </aside>
+
+  <main>
+    <h1>Manage Users</h1>
+
+    <button onclick="showAddUserForm()" class="btn-add">Add New User</button>
+
+    <table id="usersTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div id="userFormContainer" class="form-box" style="display:none;">
+      <h2 id="formTitle">Add New User</h2>
+      <label>Name:</label>
+      <input type="text" id="userName"><br>
+      <label>Email:</label>
+      <input type="email" id="userEmail"><br>
+      <label>Role:</label>
+      <select id="userRole">
+        <option value="admin">Admin</option>
+        <option value="pharmacist">Pharmacist</option>
+        <option value="staff">Staff</option>
+      </select><br>
+      <label>Password:</label>
+      <input type="password" id="userPassword"><br>
+      <label>Status:</label>
+      <select id="userStatus">
+        <option value="active">Active</option>
+        <option value="inactive">Inactive</option>
+      </select><br>
+      <button onclick="saveUser()">Save User</button>
+      <button onclick="hideUserForm()">Cancel</button>
+    </div>
+  </main>
+</div>
+
+<script src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+pharmacy-frontend/
+│
+├── index.html                   (Dashboard)
+├── login.html
+├── unauthorized.html
+│
+├── inventory/
+│   ├── list.html
+│   ├── new.html
+│   ├── view.html
+│   └── edit.html
+│
+├── pos/
+│   └── pos.html
+│
+├── purchases/
+│   ├── list.html
+│   ├── new.html
+│   └── view.html
+│
+├── prescriptions/
+│   ├── list.html
+│   └── new.html
+│
+├── reports/
+│   └── reports.html
+│
+├── admin/
+│   ├── users.html
+│   └── settings.html
+│
+├── css/
+│   ├── style.css
+│   ├── components.css
+│   └── table.css
+│
+└── js/
+    ├── app.js
+    ├── auth.js
+    ├── inventory.js
+    ├── pos.js
+    ├── purchases.js
+    ├── reports.js
+    ├── users.js
+    └── mockdata.js

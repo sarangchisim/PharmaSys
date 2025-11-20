@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Prescription List</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/prescriptions.css" />
+</head>
+
+<body class="prescriptions-list">
+<div id="layout">
+  <aside>
+    <h2>PharmaSys</h2>
+    <a href="../index.html">Dashboard</a>
+    <a href="../inventory/list.html">Inventory</a>
+    <a href="../pos/pos.html">POS / Sales</a>
+    <a href="../purchases/list.html">Purchases</a>
+    <a class="active" href="list.html">Prescriptions</a>
+    <a href="../reports/reports.html">Reports</a>
+    <a href="../admin/users.html">Admin</a>
+  </aside>
+
+  <main>
+    <h1>Prescription Records</h1>
+
+    <a href="new.html" class="btn-add">Add New Prescription</a>
+
+    <table id="prescriptionTable">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Patient Name</th>
+          <th>Doctor</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+</div>
+<script src="../js/prescriptions.js"></script>
+</body>
+</html>

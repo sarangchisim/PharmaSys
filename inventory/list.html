@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Inventory</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/table.css">
+</head>
+<body>
+
+<div id="layout">
+  <aside>
+    <h2>PharmaSys</h2>
+    <a href="../index.html">Dashboard</a>
+    <a class="active" href="list.html">Inventory</a>
+    <a href="../pos/pos.html">POS / Sales</a>
+    <a href="../purchases/list.html">Purchases</a>
+    <a href="../prescriptions/list.html">Prescriptions</a>
+    <a href="../reports/reports.html">Reports</a>
+    <a href="../admin/users.html">Admin</a>
+  </aside>
+
+  <main>
+    <div class="header-row">
+      <h1>Inventory</h1>
+      <a class="btn" href="new.html">+ Add Product</a>
+    </div>
+
+    <table id="inventoryTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Total Stock</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+  </main>
+</div>
+
+<script src="../js/mockdata.js"></script>
+<script src="../js/inventory.js"></script>
+</body>
+</html>

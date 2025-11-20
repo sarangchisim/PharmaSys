@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>POS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<div id="layout">
+  <aside>
+    <h2>PharmaSys</h2>
+    <a href="../index.html">Dashboard</a>
+    <a href="../inventory/list.html">Inventory</a>
+    <a class="active" href="pos.html">POS / Sales</a>
+    <a href="../purchases/list.html">Purchases</a>
+    <a href="../prescriptions/list.html">Prescriptions</a>
+    <a href="../reports/reports.html">Reports</a>
+    <a href="../admin/users.html">Admin</a>
+  </aside>
+
+  <main>
+    <h1>Point of Sale</h1>
+
+    <input id="search" placeholder="Search medicine..." onkeyup="searchProducts()">
+
+    <div id="productResults"></div>
+
+    <h2>Cart</h2>
+    <table id="cartTable">
+      <thead><tr><th>Name</th><th>Qty</th><th>Price</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <button class="btn">Complete Sale</button>
+  </main>
+</div>
+
+<script src="../js/mockdata.js"></script>
+<script src="../js/pos.js"></script>
+</body>
+</html>

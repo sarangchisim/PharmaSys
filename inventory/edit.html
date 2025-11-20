@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit Product — Inventory</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/inventory.css">
+</head>
+<body>
+<div id="layout">
+<aside>
+<h2>PharmaSys</h2>
+<nav>
+<a href="../index.html">Dashboard</a>
+<a href="list.html" class="active">Inventory</a>
+</nav>
+</aside>
+
+
+<main>
+<div class="header-row">
+<h1>Edit Product</h1>
+<a class="btn" href="view.html">Cancel</a>
+</div>
+
+
+<form id="editForm" class="card form-card">
+<div class="form-grid">
+<label>Product Name<input type="text" id="ename" required></label>
+<label>Generic Name<input type="text" id="egeneric"></label>
+<label>Manufacturer<input type="text" id="emanufacturer"></label>
+<label>Category<input type="text" id="ecategory"></label>
+<label>Default Selling Price<input type="number" id="esellPrice" step="0.01" required></label>
+<label>Default Purchase Price<input type="number" id="epurchasePrice" step="0.01"></label>
+</div>
+
+
+<hr>
+<h3>Batches</h3>
+<div id="editBatchesContainer"></div>
+<div class="row-gap">
+<button type="button" class="btn" id="addEditBatchBtn">+ Add Batch</button>
+</div>
+
+
+<div class="form-actions">
+<button type="submit" class="btn primary">Save Changes</button>
+<button type="button" class="btn" id="cancelEditBtn">Cancel</button>
+</div>
+</form>
+
+
+</main>
+</div>
+
+
+<script src="../js/mockdata.js"></script>
+<script src="../js/inventory.js"></script>
+</body>
+</html>

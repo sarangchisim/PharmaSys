@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>New Purchase</title>
+  <link rel="stylesheet" href="../css/purchases.css" />
+</head>
+<body class="purchases-new">
+
+  <h1>Add New Purchase</h1>
+
+  <div class="form-box">
+    <label>Date:</label>
+    <input type="date" id="date" />
+
+    <label>Supplier:</label>
+    <input type="text" id="supplier" />
+
+    <label>Items (comma separated):</label>
+    <input type="text" id="items" placeholder="Paracetamol 500mg, Amoxicillin" />
+
+    <button onclick="addPurchase()">Save Purchase</button>
+  </div>
+
+  <script src="../js/purchases.js"></script>
+</body>
+</html>

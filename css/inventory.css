@@ -1,0 +1,29 @@
+/* inventory.css - styles specific to inventory module */
+
+
+.form-card { max-width: 900px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.form-grid label { display: flex; flex-direction: column; font-size: 14px; }
+.form-grid input, .form-grid select { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+
+
+#batchesContainer, #editBatchesContainer { margin-top: 12px; }
+.batch-row { display: grid; grid-template-columns: 1fr 120px 120px 120px auto; gap: 8px; align-items: center; margin-bottom: 8px; }
+.batch-row input { padding: 6px; border: 1px solid #ddd; border-radius: 4px; }
+.batch-row .remove { background: transparent; border: none; color: #c00; cursor: pointer; }
+
+
+.form-actions { margin-top: 16px; display: flex; gap: 10px; }
+
+
+/* small utility */
+.header-row { display:flex; justify-content:space-between; align-items:center; margin-bottom: 16px; }
+
+
+.data-table { width:100%; border-collapse: collapse; background:#fff; margin-top: 8px; }
+.data-table th, .data-table td { padding: 8px 10px; border-bottom: 1px solid #eee; text-align: left; }
+
+
+.btn { display:inline-block; padding: 8px 12px; border-radius: 6px; border: 1px solid #bbb; text-decoration:none; background:#fff; }
+.btn.primary { background:#0b74de; color:#fff; border-color: #0b74de; }
+.btn.danger { background:#fff; color:#c22; border-color:#c22; }
